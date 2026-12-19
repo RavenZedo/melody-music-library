@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0a0f14" />
+      <stop offset="100%" stop-color="#09090b" />
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#5eead4" />
+      <stop offset="100%" stop-color="#10b981" />
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="36" fill="url(#bgGrad)" />
+  <rect x="16" y="16" width="480" height="480" rx="28" fill="none" stroke="#10b981" stroke-opacity="0.22" stroke-width="2" />
+  <rect x="96" y="254" width="24" height="56" rx="12" fill="#10b981" opacity="0.55" />
+<rect x="138" y="192" width="24" height="118" rx="12" fill="#5eead4" opacity="0.7000000000000001" />
+<rect x="180" y="138" width="24" height="172" rx="12" fill="#10b981" opacity="0.8500000000000001" />
+<rect x="222" y="176" width="24" height="134" rx="12" fill="#5eead4" opacity="0.55" />
+<rect x="264" y="122" width="24" height="188" rx="12" fill="#10b981" opacity="0.7000000000000001" />
+<rect x="306" y="218" width="24" height="92" rx="12" fill="#5eead4" opacity="0.8500000000000001" />
+<rect x="348" y="164" width="24" height="146" rx="12" fill="#10b981" opacity="0.55" />
+<rect x="390" y="232" width="24" height="78" rx="12" fill="#5eead4" opacity="0.7000000000000001" />
+  <text x="44" y="408" fill="#5eead4" font-family="system-ui, -apple-system, sans-serif" font-size="18" font-weight="700" letter-spacing="3">ELECTRONIC</text>
+  <text x="44" y="448" fill="#f4f4f5" font-family="system-ui, -apple-system, sans-serif" font-size="30" font-weight="700">Circuit Bloom</text>
+</svg>

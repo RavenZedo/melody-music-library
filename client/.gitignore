@@ -1,0 +1,40 @@
+# Dependencies
+node_modules/
+
+# Environment variables
+.env
+.env.*
+*.env.txt
+!.env.example
+
+# Build & cache outputs
+dist/
+dist-ssr/
+build/
+coverage/
+.vite/
+.cache/
+
+# Logs & temporary files
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+lerna-debug.log*
+*.local
+*.tmp
+*.bak
+*.swp
+*.sw?
+
+# Editor & OS directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.DS_Store
+Thumbs.db
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
