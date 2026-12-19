@@ -34,7 +34,7 @@ A full-stack MERN (MongoDB, Express.js, React, Node.js) music library, discovery
 
 **Melody – Music Library & Playlist Manager** lets registered users browse trending tracks, search across internet-wide open catalogs and local demo tracks by song title, artist, album, or genre, stream playable audio across route changes, organize custom playlists, save liked songs, and monitor listening statistics from a personal dashboard.
 
-Melody is designed as an independent, locally runnable, and production-deployable MERN application with zero runtime dependencies on proprietary AI services or external scraping.
+Melody is designed as an independent, locally runnable, and production-deployable MERN application. **Runtime usage of Antigravity, Google Gemini/Cloud, OpenAI, or any AI API is zero** — all authentication, search, playlists, and HTML5 audio playback run purely on standard JavaScript, React, Express, MongoDB Atlas, Jamendo, and MusicBrainz.
 
 ---
 
@@ -528,6 +528,8 @@ Verified screenshots captured from the live running Melody application (`http://
 ## 21. Honest Development Process & Code0 Assessment Documentation
 
 The Frigga Cloud assessment required documenting usage of the **Code0 VS Code extension**. Code0 was used during initial project planning and workspace setup before reaching its usage limit; remaining implementation, integration, testing, and cleanup were completed using **Antigravity**, alongside manual credential configuration and live testing by the developer.
+
+> **Runtime Independence Note**: Both tools were used strictly during development. The running Melody application has **zero runtime usage or dependencies** on Antigravity or any AI service and continues operating independently offline or on any Node.js/static hosting platform.
 
 ### Verifiable Development Activities
 
